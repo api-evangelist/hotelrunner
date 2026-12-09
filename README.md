@@ -72,12 +72,13 @@ HotelRunner is a Turkey-founded global hospitality technology platform - a chann
 
 Everything profiled for HotelRunner is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hotelrunner/](https://apis.io/providers/hotelrunner/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
 - [HotelRunner Channels API](https://apis.io/apis/hotelrunner/hotelrunner-channels-api/) — Connected OTA / sales channel status.
 - [HotelRunner Inventory API](https://apis.io/apis/hotelrunner/hotelrunner-inventory-api/) — Room types, master rates, availability, and restrictions.
 - [HotelRunner Reference Data API](https://apis.io/apis/hotelrunner/hotelrunner-reference-data-api/) — Read-only lookup data used for property and integration setup.
 - [HotelRunner Reservations API](https://apis.io/apis/hotelrunner/hotelrunner-reservations-api/) — Retrieve, confirm, cancel, and acknowledge reservations.
+- [HotelRunner WordPress API](https://apis.io/apis/hotelrunner/hotelrunner-wordpress-api/) — WordPress REST API for agent access.
 
 ### Published properties
 
@@ -87,7 +88,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Hotelrunner Agentic Access](https://apis.io/agentic-access/hotelrunner/hotelrunner-agentic-access/)
+- [HotelRunner Agentic Access](https://apis.io/agentic-access/hotelrunner/hotelrunner-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Channel](https://apis.io/schemas/hotelrunner/hotelrunner-channel/)
+- [IdNameList](https://apis.io/schemas/hotelrunner/hotelrunner-id-name-list/)
+- [Reservation](https://apis.io/schemas/hotelrunner/hotelrunner-reservation/)
+- [Room](https://apis.io/schemas/hotelrunner/hotelrunner-room/)
+- [StatusResult](https://apis.io/schemas/hotelrunner/hotelrunner-status-result/)
+- [UpdateResult](https://apis.io/schemas/hotelrunner/hotelrunner-update-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hotelrunner Context](https://apis.io/jsonld/hotelrunner/hotelrunner-context/)
 
 #### Collections (5)
 
@@ -99,30 +117,36 @@ Postman and Open Collection request collections.
 - [HotelRunner Custom Apps REST Channels Reference Data API](https://apis.io/collections/hotelrunner/open-hotelrunner-reference-data-api/)
 - [HotelRunner Custom Apps REST Channels Reservations API](https://apis.io/collections/hotelrunner/open-hotelrunner-reservations-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HotelRunner API Rules](https://apis.io/rules/hotelrunner/hotelrunner-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Hotelrunner Authentication](https://apis.io/security/hotelrunner/hotelrunner-authentication/)
-- [Hotelrunner Domain Security](https://apis.io/security/hotelrunner/hotelrunner-domain-security/)
+- [HotelRunner Authentication](https://apis.io/security/hotelrunner/hotelrunner-authentication/)
+- [HotelRunner Domain Security](https://apis.io/security/hotelrunner/hotelrunner-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Hotelrunner Plans Pricing](https://apis.io/plans/hotelrunner/hotelrunner-plans-pricing/)
+- [HotelRunner Plans Pricing](https://apis.io/plans/hotelrunner/hotelrunner-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Hotelrunner Rate Limits](https://apis.io/rate-limits/hotelrunner/hotelrunner-rate-limits/)
+- [HotelRunner Rate Limits](https://apis.io/rate-limits/hotelrunner/hotelrunner-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Hotelrunner Finops](https://apis.io/finops/hotelrunner/hotelrunner-finops/)
+- [HotelRunner Finops](https://apis.io/finops/hotelrunner/hotelrunner-finops/)
 
 ## Where to find this API
 
@@ -130,22 +154,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://hotelrunner.com/)
 - [Documentation](https://developers.hotelrunner.com/)
+- [Pricing](https://hotelrunner.com/en/pricing/)
+- [Support](https://support.hotelrunner.com/)
 - [Blog](https://hotelrunner.com/en/blog/)
+- [Terms of service](https://hotelrunner.com/en/terms/)
+- [Privacy policy](https://hotelrunner.com/en/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 26.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 47.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 52.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 41.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,9 +181,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -164,12 +192,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hotelrunner/](https://apis.io/providers/hotelrunner/).
 
