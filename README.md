@@ -154,6 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://hotelrunner.com/)
 - [Documentation](https://developers.hotelrunner.com/)
+- [Getting started](https://developers.hotelrunner.com/custom-apps/getting-started)
 - [Pricing](https://hotelrunner.com/en/pricing/)
 - [Support](https://support.hotelrunner.com/)
 - [Blog](https://hotelrunner.com/en/blog/)
